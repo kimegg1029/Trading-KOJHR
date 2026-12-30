@@ -33,6 +33,84 @@ body{background:#080808;color:#f5f5f5;letter-spacing:.01em;font-family:-apple-sy
 .top{border-bottom:1px solid #282828;padding-bottom:16px}.label{letter-spacing:.06em;text-transform:uppercase}.big,.stat .num,td,th{font-variant-numeric:tabular-nums}.notice{line-height:1.65}
 @media(max-width:430px){.card{padding:14px}.tabs button{font-size:10px}}
 
+
+/* Astryx-inspired UI layer — semantic tokens, neutral surfaces, restrained accent */
+:root{
+  color-scheme:dark;
+  --bg:#0b0d11;
+  --panel:#13171e;
+  --panel2:#191f28;
+  --line:#2a313c;
+  --txt:#f3f5f8;
+  --muted:#929cab;
+  --blue:#8ab4ff;
+  --cyan:#b6d0ff;
+  --purple:#b7a4ff;
+  --green:#55d6a3;
+  --red:#ff7183;
+  --r:14px;
+  --focus:rgba(138,180,255,.42);
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI",sans-serif;letter-spacing:-.18px}
+.wrap{max-width:1040px}
+.top{padding:0 0 17px;border-bottom:1px solid var(--line);margin:2px 0 18px}
+.logo{width:36px;height:36px;border-radius:11px;background:#e8edf5;color:#151a22;font-size:19px}
+.title{font-size:15px;letter-spacing:.075em;font-weight:750}
+.sub{font-size:10px;letter-spacing:.09em;color:#8792a2}
+.pill{background:#171c24;border:1px solid #303947;color:#d6dce5;border-radius:9px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 1px 2px #0003;padding:17px}
+.card h2{font-size:14px;font-weight:680;letter-spacing:-.25px;text-transform:none;margin-bottom:14px}
+.label{font-size:11px;letter-spacing:0;text-transform:none;color:#9ba6b5}
+.big{font-size:28px;font-weight:730;letter-spacing:-1.05px}
+.stat{background:#0f1319;border:1px solid #252d38;border-radius:11px}
+.stat .num{font-size:17px;font-weight:720}
+.btn{background:#e8edf5;color:#151a22;border:1px solid #e8edf5;border-radius:10px;padding:11px 14px;font-size:13px;font-weight:700;letter-spacing:-.1px}
+.btn:hover{filter:brightness(1.07)}
+.btn.secondary{background:#1a2029;border:1px solid #343e4b;color:#e4e9f0}
+.btn.purple{background:#8f7ae8;border-color:#8f7ae8;color:#fff}
+.btn.danger{background:#c94b60;border-color:#c94b60;color:#fff}
+.person{background:#141a22;border:1px solid #2b3440;border-radius:12px;padding:13px;transition:border-color .16s,background .16s}
+.person:hover{background:#19212b;border-color:#52647d}
+.avatar,.avatar.p{width:40px;height:40px;border-radius:11px;background:#26364c;color:#dce9ff}
+.tabs{background:#0d1117f2;border:1px solid #272f3a;border-radius:13px;padding:6px;gap:5px}
+.tabs button{border-radius:9px;color:#929dad;padding:9px 3px}
+.tabs button.active{background:#202b3a;color:#d9e8ff}
+.tabs b{font-size:16px}
+.exchange{background:#0e131a;border:1px solid #2b3440;border-radius:10px;padding:3px}
+.exchange button{border-radius:7px;padding:9px}
+.exchange button.active{background:#dce8fa;color:#18202b}
+.field input,.field select,.field textarea{background:#0e131a;border:1px solid #303a47;border-radius:9px;color:var(--txt);padding:11px 12px;transition:border-color .15s,box-shadow .15s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#8ab4ff;box-shadow:0 0 0 3px var(--focus);outline:0}
+button:focus-visible{outline:2px solid #8ab4ff;outline-offset:2px}
+.coin{border-color:#252e39;padding:13px 0}
+.coinicon{width:32px;height:32px;border-radius:10px;background:#202b39;color:#e0e9f7}
+.coinname{font-size:13px;font-weight:680}
+.coinmeta{color:#8e9aaa}
+.notice{background:#151e2a;border:1px solid #34475f;border-radius:10px;color:#c4d3e8;padding:11px 12px}
+.notice.red{background:#24161b;border-color:#633440;color:#f1c0c8}
+.tag{background:#1a2635;border:1px solid #354a64;color:#c4d9f5;border-radius:6px}
+.detailbtn{background:#1b2430;border:1px solid #344253;border-radius:8px;color:#dce6f4}
+.modalbg{background:#05070bd9;backdrop-filter:blur(7px)}
+.modal{background:#141a22;border:1px solid #35404e;border-radius:16px;box-shadow:0 22px 70px #0009}
+.emergency{background:#211519;border:1px solid #633440;border-radius:12px}
+.quickbuttons button{background:#171e27;border:1px solid #303b49;border-radius:9px;color:#dce4ee}
+.quickbuttons button.active{background:#dce8fa;border-color:#dce8fa;color:#18202b}
+.switch input:checked+.slidertrack{background:#789bd0}
+.slidertrack{border-radius:99px}
+.slidertrack:before{border-radius:50%}
+.footnote{color:#7f8a99}
+.positive{color:var(--green)!important}.negative{color:var(--red)!important}
+@media(min-width:650px){
+  .wrap{padding:25px 24px 44px}
+  .tabs{position:static;margin:16px 0 20px}
+}
+@media(max-width:430px){
+  .wrap{padding-left:13px;padding-right:13px}
+  .card{padding:14px}
+  .big{font-size:25px}
+}
+
 </style>
 </head>
 <body>
